@@ -1,7 +1,9 @@
 an overview of preprocessing methods:
 <table><tr><td>
+
 ![](http://i.stack.imgur.com/caYm2.jpg?s=128)
 ![](http://i.imgur.com/B7iqJDk.png)
+
 </td><td>
 <pre>
 Mat res;
@@ -41,4 +43,4 @@ res.push_back(re);
 ocv = res;
 
 </pre>
-</td'></tr></table>
+</td></tr></table>
