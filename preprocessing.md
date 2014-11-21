@@ -11,14 +11,20 @@ an overview of preprocessing methods:
 <pre>
 Mat res;
 
-Mat gray; cvtColor(ocv,gray,COLOR_BGR2GRAY);
-res.push_back(gray);
+Mat gray; 
+
+cvtColor(ocv,gray,COLOR_BGR2GRAY);
+
+
+
+
 
 //--------------------------------
 
 Mat eq;
 equalizeHist(gray,eq);
-res.push_back(eq);
+
+
 
 //--------------------------------
 
@@ -26,6 +32,10 @@ Mat cl;
 Ptr<CLAHE> clahe(createCLAHE(70));
 clahe->apply(gray,cl);
 res.push_back(cl);
+
+
+
+
 
 //--------------------------------
 
@@ -42,8 +52,6 @@ retina->setup(ret_params);
 retina->run(gray); 
 retina->getParvo(re);
 res.push_back(re);
-
-ocv = res;
 
 </pre>
 </td></tr></table>
