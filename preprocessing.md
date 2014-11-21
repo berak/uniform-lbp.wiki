@@ -1,9 +1,9 @@
 an overview of preprocessing methods:
-
+<table><tr><td>
 ![](http://i.stack.imgur.com/caYm2.jpg?s=128)
 ![](http://i.imgur.com/B7iqJDk.png)
-
-<code>
+</td><td>
+<pre>
 Mat res;
 
 Mat gray; cvtColor(ocv,gray,COLOR_BGR2GRAY);
@@ -40,4 +40,5 @@ res.push_back(re);
 
 ocv = res;
 
-</code>
+</pre>
+</td'></tr></table>
