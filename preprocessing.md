@@ -9,14 +9,10 @@ an overview of preprocessing methods:
 
 </td><td>
 <pre>
-Mat res;
 
 Mat gray; 
 
 cvtColor(ocv,gray,COLOR_BGR2GRAY);
-
-
-
 
 
 //--------------------------------
@@ -24,17 +20,12 @@ cvtColor(ocv,gray,COLOR_BGR2GRAY);
 Mat eq;
 equalizeHist(gray,eq);
 
-
-
 //--------------------------------
 
 Mat cl;
 Ptr<CLAHE> clahe(createCLAHE(70));
 clahe->apply(gray,cl);
 res.push_back(cl);
-
-
-
 
 
 //--------------------------------
