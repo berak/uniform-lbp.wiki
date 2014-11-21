@@ -8,7 +8,7 @@ an overview of preprocessing methods:
 <img src=http://i.imgur.com/B7iqJDk.png>
 
 </td><td>
-<code><pre>
+<pre> ```
 
 
 
@@ -39,7 +39,7 @@ equalizeHist(gray,eq);
 Mat cl;
 Ptr<CLAHE> clahe(createCLAHE(70));
 clahe->apply(gray,cl);
-res.push_back(cl);
+
 
 
 //--------------------------------
@@ -56,7 +56,9 @@ retina->setup(ret_params);
 
 retina->run(gray); 
 retina->getParvo(re);
-res.push_back(re);
 
-</code></pre>
+
+``` 
+
+</pre>
 </td></tr></table>
