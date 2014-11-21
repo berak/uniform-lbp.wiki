@@ -1,8 +1,11 @@
 an overview of preprocessing methods:
 <table><tr><td>
 
-![](http://i.stack.imgur.com/caYm2.jpg?s=128)
-![](http://i.imgur.com/B7iqJDk.png)
+<img src=http://i.stack.imgur.com/caYm2.jpg?s=128>
+
+<br>
+
+<img src=http://i.imgur.com/B7iqJDk.png>
 
 </td><td>
 <pre>
