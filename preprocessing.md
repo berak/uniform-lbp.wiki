@@ -12,10 +12,13 @@ an overview of preprocessing methods:
 
 
 
+
 //--------------------------------
 
 
 Mat ocv; // our color input image
+
+
 
 
 //--------------------------------
