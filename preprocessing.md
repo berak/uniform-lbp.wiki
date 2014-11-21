@@ -8,7 +8,7 @@ an overview of preprocessing methods:
 <img src=http://i.imgur.com/B7iqJDk.png>
 
 </td><td>
-<pre>
+<code><pre>
 
 
 
@@ -58,5 +58,5 @@ retina->run(gray);
 retina->getParvo(re);
 res.push_back(re);
 
-</pre>
+</code></pre>
 </td></tr></table>
