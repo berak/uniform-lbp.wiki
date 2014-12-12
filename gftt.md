@@ -20,11 +20,11 @@ accumulate a mean image from cropped lfw:
 
 ![](https://github.com/berak/uniform-lbp/raw/master/img/lfw2mean.png)
 
-then get GFFT keypoints:
+then get GFTT keypoints:
 
     vector<KeyPoint> kp;
-    Ptr<Feature2D> gfft = GFTTDetector::create(64);
-    gfft->detect(meanI, kp);
+    Ptr<Feature2D> gftt = GFTTDetector::create(64);
+    gftt->detect(meanI, kp);
 
 ![](https://github.com/berak/uniform-lbp/raw/master/img/lfw2kp.png)
 
