@@ -18,3 +18,4 @@ accumulate a mean image from cropped lfw:
         data.convertTo(meanI, CV_8U);
 
 
+![](https://github.com/berak/uniform-lbp/raw/master/img/lfw2mean.png)
