@@ -19,3 +19,13 @@ accumulate a mean image from cropped lfw:
 
 
 ![](https://github.com/berak/uniform-lbp/raw/master/img/lfw2mean.png)
+
+then get GFFT keypoints:
+
+    vector<KeyPoint> kp;
+    Ptr<Feature2D> gfft = GFTTDetector::create(64);
+    gfft->detect(meanI, kp);
+
+![](https://github.com/berak/uniform-lbp/raw/master/img/lfw2kp.png)
+
+now use those, to get/compare descriptors. nice & fast !
