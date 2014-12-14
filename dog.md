@@ -56,5 +56,5 @@ cerr << f4(Rect(20,20,5,5)) << endl;
 ```
 
 </td></tr>
-</table>
+
 
