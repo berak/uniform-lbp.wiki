@@ -54,6 +54,8 @@ cerr << f4(Rect(20,20,5,5)) << endl;
 
 ![](https://github.com/berak/uniform-lbp/raw/master/img/dog.png)
 
-</td></tr>
+lala
+
+</td></tr></table>
 
 
