@@ -1,5 +1,7 @@
 to my surprise, doing one convolution with the difference of kernels, seems to be equivalent to the difference of two convolutions:
 
+<table><tr><td>
+
 ```
 Mat g1 = getGaussianKernel(3, CV_PI*1);
 Mat g2 = getGaussianKernel(3, CV_PI*.5);
@@ -29,5 +31,7 @@ cerr << f4(Rect(20,20,5,5)) << endl;
 
 ```
 
+</td>
+<td>
 
-
+</td></tr>
