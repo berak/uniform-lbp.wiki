@@ -5,7 +5,6 @@ to my surprise, doing one convolution with the difference of kernels, seems to b
 
 ![](https://github.com/berak/uniform-lbp/raw/master/img/dog.png)
 
-lala
 
 </td>
 <td>
