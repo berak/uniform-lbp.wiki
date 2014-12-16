@@ -30,7 +30,8 @@ then get GFTT keypoints:
 
 or maybe, even KAZE:
 
-    Ptr<Feature2D> kaze = KAZE::create(true,true,0.00008); // lowered thresh to get enough kp
+    // lowered threshold to get enough keypoints
+    Ptr<Feature2D> kaze = KAZE::create(true,true,0.00008); 
 
 ![](https://github.com/berak/uniform-lbp/raw/master/img/lfw2kp_kaze.png)
 
