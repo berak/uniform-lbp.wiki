@@ -35,4 +35,6 @@ or maybe, even KAZE:
 
 ![](https://github.com/berak/uniform-lbp/raw/master/img/lfw2kp_kaze.png)
 
-now use those, to get/compare descriptors, or place Rects around them fol lbph. nice & fast !
+now use those, to get/compare descriptors, or place Rects around them fol lbph. 
+
+nice & fast !
