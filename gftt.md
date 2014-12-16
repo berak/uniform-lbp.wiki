@@ -28,4 +28,10 @@ then get GFTT keypoints:
 
 ![](https://github.com/berak/uniform-lbp/raw/master/img/lfw2kp.png)
 
+or maybe, even KAZE:
+
+    Ptr<Feature2D> kaze = KAZE::create(true,true,0.00008); // lowered thresh to get enough kp
+
+![](https://github.com/berak/uniform-lbp/raw/master/img/lfw2kp_kaze.png)
+
 now use those, to get/compare descriptors. nice & fast !
