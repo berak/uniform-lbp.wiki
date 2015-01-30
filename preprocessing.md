@@ -32,6 +32,7 @@ Mat gray;
 cvtColor(ocv,gray,COLOR_BGR2GRAY);
 
 
+
 //--------------------------------
 
 Mat eq;
