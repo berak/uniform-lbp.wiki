@@ -37,6 +37,7 @@ cvtColor(ocv,gray,COLOR_BGR2GRAY);
 Mat eq;
 equalizeHist(gray,eq);
 
+
 //--------------------------------
 
 Mat cl;
